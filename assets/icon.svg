@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="PITCH 11">
+  <rect width="512" height="512" rx="113" fill="#08121d"/>
+  <circle cx="256" cy="256" r="159" fill="#f7d46a"/>
+  <path d="M256 189 L320 236 L296 311 L216 311 L192 236 Z" fill="#17202a"/>
+  <circle cx="256" cy="119" r="21" fill="#17202a"/>
+  <circle cx="386" cy="213" r="21" fill="#17202a"/>
+  <circle cx="336" cy="367" r="21" fill="#17202a"/>
+  <circle cx="176" cy="367" r="21" fill="#17202a"/>
+  <circle cx="126" cy="213" r="21" fill="#17202a"/>
+  <g stroke="#17202a" stroke-width="7" stroke-linecap="round">
+    <line x1="256" y1="209" x2="256" y2="140"/>
+    <line x1="292" y1="235" x2="365" y2="213"/>
+    <line x1="278" y1="284" x2="325" y2="347"/>
+    <line x1="234" y1="284" x2="187" y2="347"/>
+    <line x1="220" y1="235" x2="147" y2="213"/>
+  </g>
+</svg>

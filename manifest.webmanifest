@@ -1,0 +1,18 @@
+{
+  "name": "PITCH 11 · AI 풋볼 클럽",
+  "short_name": "PITCH 11",
+  "description": "PITCH 11 — AI 축구 클럽. 선수 영입, 클럽 운영, 전술형 팀 AI, 고속 강화학습을 갖춘 축구 게임.",
+  "lang": "ko",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#08121d",
+  "theme_color": "#081522",
+  "icons": [
+    { "src": "assets/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "assets/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "assets/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" },
+    { "src": "assets/icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" }
+  ]
+}
