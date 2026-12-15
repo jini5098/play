@@ -179,9 +179,9 @@ button{box-shadow:0 5px 14px #0002}button:active{transform:translateY(0) scale(.
 .brain-card{background:linear-gradient(145deg,#102233,#0b1926)}.brain-badge{box-shadow:inset 0 1px #fff2}.prob-bar i{transition:width .25s ease}.log-item{background:linear-gradient(100deg,#102131,#0b1925)}
 .match-actions button{min-height:38px}.match-state{font-variant-numeric:tabular-nums}.result-head strong{font-weight:950}.result-stat{background:linear-gradient(145deg,#112638,#0b1925)}
 .pause-overlay{display:none;position:absolute;z-index:29;inset:0;place-items:center;background:#04111dbb;backdrop-filter:blur(7px)}.pause-overlay.show{display:grid}.pause-box{width:min(420px,calc(100vw - 36px));padding:26px;border:1px solid #7896a8;border-radius:20px;text-align:center;background:linear-gradient(145deg,#173149,#091827);box-shadow:0 25px 90px #000b}.pause-box h2{margin:3px 0 8px;font-size:26px}.pause-box p{margin:0 0 18px;color:#b5c7d5;font-size:12px}.pause-box>div:last-child{display:flex;justify-content:center;gap:8px;flex-wrap:wrap}.pause-box button{min-width:130px}
-.touch-controls{display:none}.touch-dpad,.touch-actions{display:flex;flex-direction:column;gap:6px}.touch-dpad>div{display:flex;gap:6px}.touch-controls button{width:44px;height:42px;padding:0;background:#071725d9;border-color:#ffffff55;touch-action:none;user-select:none;-webkit-user-select:none}.touch-actions{flex-direction:row;align-items:flex-end}.touch-actions button{width:62px;height:48px;font-size:11px}.touch-actions .touch-shoot{background:linear-gradient(145deg,#f6d975,#d79d32);color:#172330;border-color:#ffe6a0}
+.touch-controls{display:none}.touch-stick{position:relative;width:108px;height:108px;border-radius:50%;background:#071725b8;border:1.5px solid #ffffff44;box-shadow:inset 0 0 18px #0006;touch-action:none;user-select:none;-webkit-user-select:none}.touch-stick:before{content:"";position:absolute;inset:18px;border-radius:50%;border:1px dashed #ffffff24;pointer-events:none}.touch-knob{position:absolute;left:50%;top:50%;width:44px;height:44px;margin:-22px 0 0 -22px;border-radius:50%;background:linear-gradient(145deg,#f6d975,#d79d32);border:1.5px solid #fff2ba;box-shadow:0 4px 12px #0007;pointer-events:none;transition:transform .04s linear}.touch-actions{display:flex;flex-direction:row;align-items:flex-end;gap:7px}.touch-controls button{min-width:52px;height:48px;padding:0 10px;background:#071725d9;border-color:#ffffff55;font-size:11px;touch-action:none;user-select:none;-webkit-user-select:none}.touch-actions .touch-switch{min-width:44px;height:40px;font-size:10px;color:#bde5ff;border-color:#72b9e866}.touch-actions .touch-shoot{min-width:64px;height:52px;background:linear-gradient(145deg,#f6d975,#d79d32);color:#172330;border-color:#ffe6a0;font-weight:950}
 @media(max-width:900px){.home-shell{min-height:calc(100dvh - 140px)}.home-art{display:none}.home-copy{max-width:700px;margin:auto;width:100%}.home-shortcuts{grid-template-columns:repeat(3,minmax(0,1fr))}.home-shortcuts button{display:flex;min-height:92px}.home-shortcuts button small{white-space:normal}}
-@media(max-width:700px){.home-shell{padding:19px 14px;min-height:calc(100dvh - 125px)}.home-start-row{gap:7px}.home-start-row select{flex:1;min-width:0}.home-kickoff{flex-basis:100%}.home-shortcuts{grid-template-columns:repeat(3,minmax(0,1fr))}.home-shortcuts button{padding:9px 6px;align-items:center;text-align:center}.home-shortcuts button b{white-space:normal}.home-shortcuts button small{font-size:8px}.home-utility-row{justify-content:center}.save-indicator{width:100%;justify-content:center}.touch-controls{display:flex;position:absolute;z-index:24;left:14px;right:14px;bottom:14px;align-items:flex-end;justify-content:space-between;pointer-events:none}.touch-controls>*{pointer-events:auto}.pitch-foot{bottom:76px!important}}
+@media(max-width:700px){.home-shell{padding:19px 14px;min-height:calc(100dvh - 125px)}.home-start-row{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px 8px;align-items:center}.home-start-row label{grid-row:1;text-align:left;padding-left:2px}.home-start-row label:nth-of-type(1){grid-column:1}.home-start-row label:nth-of-type(2){grid-column:2}.home-start-row label:nth-of-type(3){grid-column:3}.home-start-row select{grid-row:2;width:100%;min-width:0;padding:10px 8px;font-size:12px}.home-start-row select:nth-of-type(1){grid-column:1}.home-start-row select:nth-of-type(2){grid-column:2}.home-start-row select:nth-of-type(3){grid-column:3}.home-kickoff{grid-column:1/-1;grid-row:3;width:100%;margin-top:4px}.home-shortcuts{grid-template-columns:repeat(3,minmax(0,1fr))}.home-shortcuts button{padding:9px 6px;align-items:center;text-align:center}.home-shortcuts button b{white-space:normal}.home-shortcuts button small{font-size:8px}.home-utility-row{justify-content:center}.save-indicator{width:100%;justify-content:center}.touch-controls{display:flex;position:absolute;z-index:24;left:14px;right:14px;bottom:14px;align-items:flex-end;justify-content:space-between;pointer-events:none}.touch-controls>*{pointer-events:auto}.pitch-foot{bottom:76px!important}}
 @media(pointer:coarse) and (max-width:1100px){.touch-controls{display:flex}}
 @media(max-width:460px){.brand small{font-size:8px}.wallet-item{padding:7px 8px;font-size:10px}.install-app{font-size:10px;padding:7px 8px}.home-copy h2{font-size:34px}.home-shortcuts{gap:6px}.home-shortcuts button span{font-size:17px}.utility-btn{font-size:9px}}
 @media(max-height:720px) and (min-width:901px){.home-shell{min-height:calc(100dvh - 165px);padding:20px 26px}.home-art{height:48vh;min-height:250px}.art-ball{font-size:150px}.home-copy h2{font-size:42px;margin:4px 0 9px}.home-copy>p{margin-bottom:13px;font-size:12px}.home-start-row{margin-bottom:12px}.home-shortcuts button{min-height:82px;padding:9px}}
@@ -192,7 +192,7 @@ body.immersive-match .pitch-head .fixture#clock{color:var(--gold);font-variant-n
 
 
 @media(max-width:700px){
- body.immersive-match .pitch-head{left:50%;transform:translateX(-50%);top:max(8px,env(safe-area-inset-top));width:min(158px,calc(100vw - 224px));min-width:145px;padding:6px 9px;gap:7px;}
+ body.immersive-match .pitch-head{left:10px;transform:none;top:max(8px,env(safe-area-inset-top));width:auto;min-width:0;padding:6px 10px;gap:8px;}
  body.immersive-match .scoreline{font-size:17px;letter-spacing:0}
  body.immersive-match .scoreline span{padding:0 4px}
  body.immersive-match .pitch-head .fixture{font-size:14px}
@@ -230,7 +230,7 @@ body.immersive-match .pitch-head .fixture#clock{color:var(--gold);font-variant-n
 .ai3-metric b{display:block;font-size:15px;color:#f4d982;font-variant-numeric:tabular-nums;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
 .ai3-metric small{display:block;color:var(--muted);font-size:9px;margin-top:3px;line-height:1.3}
 .ai3-scenario{font-size:10px;color:#a8c4d6;margin-top:9px;line-height:1.5}
-@media(max-width:620px){.ai3-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:620px){.ai3-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.league-table-panel{padding:12px 10px}.league-table{min-width:0;font-size:10px;table-layout:fixed}.league-table th,.league-table td{padding:7px 2px}.league-table th:nth-child(1),.league-table td:nth-child(1){width:22px}.league-table th:nth-child(2),.league-table td:nth-child(2){width:auto;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;padding-left:4px;padding-right:4px}.league-table th:nth-child(n+3),.league-table td:nth-child(n+3){width:28px}.league-table th:last-child,.league-table td:last-child{width:34px;font-weight:900}}
 
 </style>
 </head>
@@ -280,11 +280,11 @@ body.immersive-match .pitch-head .fixture#clock{color:var(--gold);font-variant-n
      <div class="pitch-head"><div><div class="live-mark" id="liveMark">● MATCH READY</div><div class="fixture">PITCH UNITED <span style="color:#7abfff">🔵</span> <span style="color:#aab8c5">vs</span> 🔴 CPU SELECT</div></div><div class="scoreline" id="scoreline">0 <span>:</span> 0</div><div class="fixture" id="clock">03:00</div></div>
      <div class="canvas-wrap"><canvas id="game" width="1100" height="690" aria-label="PITCH 11 축구 경기장. WASD로 이동하고 Space로 슈팅, E로 패스합니다." role="img"></canvas></div>
      <div class="pitch-foot"><span>조작 <b>WASD</b> 이동 · <b>SPACE</b> 슛 · <b>E</b> 패스 · <b>Q</b> 선수 변경</span><span id="ballStatus">공 소유 · 없음</span></div>
-     <div class="match-actions"><span class="match-state" id="matchState">경기 준비 중</span><button class="primary" id="pauseMatch" disabled>일시정지</button><button id="exitToMenu">메뉴</button><button id="startMatch" hidden>경기 시작</button></div>
+     <div class="match-actions"><span class="match-state" id="matchState">경기 준비 중</span><button class="secondary" id="soundToggle" aria-label="효과음 켜기/끄기" title="효과음 켜기/끄기">🔊</button><button class="primary" id="pauseMatch" disabled>일시정지</button><button id="exitToMenu">메뉴</button><button id="startMatch" hidden>경기 시작</button></div>
      <div class="pause-overlay" id="pauseOverlay" role="dialog" aria-modal="true" aria-labelledby="pauseTitle"><div class="pause-box"><div class="eyebrow">MATCH PAUSED</div><h2 id="pauseTitle">잠시 쉬어가기</h2><p>경기 시간은 멈춰 있어. 준비되면 다시 시작해.</p><div><button class="primary" id="resumeMatch">경기 계속하기</button><button id="pauseMenu">메뉴로 나가기</button></div></div></div>
      <div class="touch-controls" id="touchControls" aria-label="터치 조작">
-      <div class="touch-dpad"><button data-move="w" aria-label="위로 이동">▲</button><div><button data-move="a" aria-label="왼쪽 이동">◀</button><button data-move="s" aria-label="아래로 이동">▼</button><button data-move="d" aria-label="오른쪽 이동">▶</button></div></div>
-      <div class="touch-actions"><button data-action="pass">패스</button><button data-action="shoot" class="touch-shoot">슛</button></div>
+      <div class="touch-stick" id="touchStick" aria-label="360도 이동 조이스틱"><div class="touch-knob" id="touchKnob"></div></div>
+      <div class="touch-actions"><button data-action="switch" class="touch-switch" aria-label="선수 변경">교체</button><button data-action="pass">패스</button><button data-action="shoot" class="touch-shoot">슛</button></div>
      </div>
      <div class="result-panel" id="resultPanel"></div>
     </div>
@@ -577,7 +577,32 @@ function bestPassTarget(p){
  }
  return best;
 }
-function kick(p,target,power,kind='pass'){const n=norm(target.x-ball.x,target.y-ball.y);ball.vx=n.x*power;ball.vy=n.y*power;lastTouch=p;owner=null;statEvent(p.side,kind==='shot'?'shots':'passes');}
+const SFX_KEY='pitch11_sfx';let sfxOn=localStorage.getItem(SFX_KEY)!=='off';let sfxCtx=null;const joyVec={x:0,y:0};
+function playSfx(kind){
+ if(!sfxOn||training)return;
+ try{
+  const AC=window.AudioContext||window.webkitAudioContext;if(!AC)return;
+  if(!sfxCtx)sfxCtx=new AC();
+  if(sfxCtx.state==='suspended')sfxCtx.resume().catch(()=>{});
+  const t=sfxCtx.currentTime,g=sfxCtx.createGain();g.connect(sfxCtx.destination);
+  if(kind==='kick'||kind==='shot'){
+   const o=sfxCtx.createOscillator();o.type='triangle';o.frequency.setValueAtTime(kind==='shot'?210:160,t);o.frequency.exponentialRampToValueAtTime(48,t+(kind==='shot'?.14:.09));
+   g.gain.setValueAtTime(kind==='shot'?.22:.14,t);g.gain.exponentialRampToValueAtTime(.001,t+(kind==='shot'?.15:.1));
+   o.connect(g);o.start(t);o.stop(t+.16);
+  }else if(kind==='whistle'){
+   const o=sfxCtx.createOscillator();o.type='sine';o.frequency.setValueAtTime(2750,t);o.frequency.setValueAtTime(2920,t+.08);o.frequency.setValueAtTime(2780,t+.16);
+   g.gain.setValueAtTime(.11,t);g.gain.exponentialRampToValueAtTime(.001,t+.32);
+   o.connect(g);o.start(t);o.stop(t+.33);
+  }else if(kind==='goal'){
+   [523.25,659.25,783.99,1046.5].forEach((f,idx)=>{
+    const o=sfxCtx.createOscillator(),gn=sfxCtx.createGain();o.type='triangle';o.frequency.setValueAtTime(f,t+idx*.07);
+    gn.gain.setValueAtTime(.14,t+idx*.07);gn.gain.exponentialRampToValueAtTime(.001,t+idx*.07+.28);
+    o.connect(gn);gn.connect(sfxCtx.destination);o.start(t+idx*.07);o.stop(t+idx*.07+.3);
+   });
+  }
+ }catch{}
+}
+function kick(p,target,power,kind='pass'){const n=norm(target.x-ball.x,target.y-ball.y);ball.vx=n.x*power;ball.vy=n.y*power;lastTouch=p;owner=null;statEvent(p.side,kind==='shot'?'shots':'passes');playSfx(kind==='shot'?'shot':'kick');}
 function aiPossession(p){
  if(!p||owner!==p)return;
  if(p.lastAIDecisionTick!==undefined&&tick-p.lastAIDecisionTick<18)return;
@@ -599,11 +624,12 @@ function aiPossession(p){
  // If the direct lane is blocked, recycle possession instead of blindly running into a defender.
  if(pressure<58&&pass&&clearPass&&forward>-100){kick(p,pass,clamp(9+dist(p,pass)*.006,9,13),'pass');return;}
 }
-function userKick(shot){if(owner!==selected){toast('공을 소유하거나 가까이 있어야 해!');return;}if(shot){const goal={x:enemyGoal(selected),y:clamp(ball.y+(keys.arrowup?-65:keys.arrowdown?65:0),-GOAL_HALF*.78,GOAL_HALF*.78)},n=norm(goal.x-ball.x,goal.y-ball.y),power=13+stat(selected,'SHO')*.045;ball.vx=n.x*power;ball.vy=n.y*power;lastTouch=selected;owner=null;statEvent(selected.side,'shots');toast('슛!');}else{const target=bestPassTarget(selected);if(!target){toast('패스할 동료가 없어!');return;}kick(selected,target,10+stat(selected,'PAS')*.045);toast('패스!');}}
+function userKick(shot){if(owner!==selected){toast('공을 소유하거나 가까이 있어야 해!');return;}if(shot){const aimY=keys.arrowup?-65:keys.arrowdown?65:(Math.abs(joyVec.y)>.18?joyVec.y*68:0);const goal={x:enemyGoal(selected),y:clamp(ball.y+aimY,-GOAL_HALF*.78,GOAL_HALF*.78)},n=norm(goal.x-ball.x,goal.y-ball.y),power=13+stat(selected,'SHO')*.045;ball.vx=n.x*power;ball.vy=n.y*power;lastTouch=selected;owner=null;statEvent(selected.side,'shots');playSfx('shot');toast('슛!');}else{const target=bestPassTarget(selected);if(!target){toast('패스할 동료가 없어!');return;}kick(selected,target,10+stat(selected,'PAS')*.045);toast('패스!');}}
 function acquireBall(){if(owner){const f=norm(owner.faceX||sign(owner),owner.faceY||0);ball.x=owner.x+f.x*(PR+BR+3);ball.y=owner.y+f.y*(PR+BR+3);ball.vx=owner.vx*.75;ball.vy=owner.vy*.75;return;}if(Math.hypot(ball.vx,ball.vy)>4.8)return;let best=null,bd=PR+BR+7;for(const p of allPlayers()){const dd=dist(p,ball);if(dd<bd){bd=dd;best=p;}}if(best){owner=best;lastTouch=best;}}
 function updateBall(){if(!owner){ball.x+=ball.vx;ball.y+=ball.vy;ball.vx*=.992;ball.vy*=.992;if(Math.abs(ball.vx)+Math.abs(ball.vy)<.06)ball.vx=ball.vy=0;if(ball.y<FIELD.t+BR||ball.y>FIELD.b-BR){ball.y=clamp(ball.y,FIELD.t+BR,FIELD.b-BR);ball.vy*=-.7;}if((ball.x<FIELD.l+BR||ball.x>FIELD.r-BR)&&Math.abs(ball.y)>GOAL_HALF){ball.x=clamp(ball.x,FIELD.l+BR,FIELD.r-BR);ball.vx*=-.7;}}acquireBall();}
 function reinforce(p,result){const history=p.actionHistory||[];if(!history.length)return 0;const recent=history.slice(-40),groups=new Map();recent.forEach((e,i)=>{const weight=.35+.65*((i+1)/recent.length),k=e.state+'::'+e.action,item=groups.get(k)||{state:e.state,action:e.action,weight:0};item.weight+=weight;groups.set(k,item);});let count=0;for(const item of groups.values()){const credit=Math.min(1,item.weight/2.8),pol=policyRow(p,item.state),delta=.46*credit*result;pol[item.action]=clamp(pol[item.action]+delta,-4,4);for(let i=0;i<5;i++)if(i!==item.action)pol[i]=clamp(pol[i]-delta/4,-4,4);const q=qRow(p,item.state);q[item.action]=clamp(q[item.action]+.56*credit*result,-8,8);p.brain.updates++;totalUpdates++;count++;}if(result>0)p.brain.goalsFor++;else p.brain.goalsAgainst++;p.brain.lastOutcome=result;p.actionHistory=[];return count;}
 function onGoal(side){
+ playSfx('goal');
  score[side==='blue'?0:1]++;const scorer=lastTouch&&lastTouch.side===side?lastTouch.card.name:'자책골 / 굴절';sessionGoalEvents.push({side,scorer,second:clockTicks});const actionSummary={blue:{},red:{}};for(const p of allPlayers()){for(const e of (p.actionHistory||[]).slice(-12)){const k=ACTIONS[e.action];actionSummary[p.side][k]=(actionSummary[p.side][k]||0)+1;}}
  let positive=0,negative=0;for(const p of allPlayers()){const result=p.side===side?1:-1;updateLearning(p,stateKey(p,nearestToBall(teamOf(p.side))),true,result>0?2.2:-2.2);const changed=reinforce(p,result);if(result>0){goalBoosts+=changed;positive+=changed;}else{goalPenalties+=changed;negative+=changed;}p.prevState=null;p.prevAction=null;}
  addLearningLog({type:'goal',side,score:score.slice(),headline:side==='blue'?'PITCH UNITED 득점':'CPU SELECT 득점',detail:`행동 확률 강화 ${positive}회 · 억제 ${negative}회`,positive,negative,actions:actionSummary});
@@ -625,7 +651,7 @@ function step(){
  const controlled=manual&&!training?selected:null;
  for(const p of allPlayers()){
   const nearest=nearestToBall(teamOf(p.side));
-  if(p===controlled){let dx=(keys.d||keys.arrowright?1:0)-(keys.a||keys.arrowleft?1:0),dy=(keys.s||keys.arrowdown?1:0)-(keys.w||keys.arrowup?1:0);if(dx||dy){const n=norm(dx,dy),speed=2.9+stat(p,'PAC')*.018;p.vx+=(n.x*speed-p.vx)*.38;p.vy+=(n.y*speed-p.vy)*.38;p.faceX=n.x;p.faceY=n.y;}else{p.vx*=.72;p.vy*=.72;}p.x=clamp(p.x+p.vx,FIELD.l+PR,FIELD.r-PR);p.y=clamp(p.y+p.vy,FIELD.t+PR,FIELD.b-PR);continue;}
+  if(p===controlled){let dx=(keys.d||keys.arrowright?1:0)-(keys.a||keys.arrowleft?1:0)+joyVec.x,dy=(keys.s||keys.arrowdown?1:0)-(keys.w||keys.arrowup?1:0)+joyVec.y;const mag=Math.hypot(dx,dy);if(mag>.08){const n=mag>1?norm(dx,dy):{x:dx,y:dy},speed=2.9+stat(p,'PAC')*.018;p.vx+=(n.x*speed-p.vx)*.38;p.vy+=(n.y*speed-p.vy)*.38;const fn=norm(dx,dy);p.faceX=fn.x;p.faceY=fn.y;}else{p.vx*=.72;p.vy*=.72;}p.x=clamp(p.x+p.vx,FIELD.l+PR,FIELD.r-PR);p.y=clamp(p.y+p.vy,FIELD.t+PR,FIELD.b-PR);continue;}
   if(tick%12===0){updateLearning(p,stateKey(p,nearest));chooseAction(p,nearest);}const target=targetFor(p,nearest);p.targetX=target.x;p.targetY=target.y;let speed=2.1+stat(p,'PAC')*.011;if(p.role==='GK')speed*=.85;if(p.side==='red')speed*=({easy:.91,normal:1,hard:1.09}[difficulty]||1);if(training)speed*=1.13;if(owner===p){const carry=dribbleTarget(p);moveToward(p,carry.x,carry.y,speed*.88);aiPossession(p);}else moveToward(p,target.x,target.y,speed);
  }
  updateBall();goalCheck();if(owner){const carrier=owner;for(const opp of oppOf(carrier)){const tackle=stat(opp,'DEF')/100;if(dist(opp,carrier)<PR*2.2&&Math.random()<(.008+tackle*.023)*(carrier.side==='red'?({easy:.82,normal:1,hard:1.16}[difficulty]||1):1)){owner=opp;lastTouch=opp;statEvent(opp.side,'tackles');break;}}}
@@ -681,7 +707,7 @@ function updateHUD(){
 function resetPositions(){owner=null;lastTouch=null;ball={x:0,y:0,vx:0,vy:0};blue.forEach((p,i)=>{p.x=FORM_BLUE[i].x;p.y=FORM_BLUE[i].y;p.vx=p.vy=0;});red.forEach((p,i)=>{p.x=FORM_RED[i].x;p.y=FORM_RED[i].y;p.vx=p.vy=0;});camera.x=selected.x-W/2;camera.y=selected.y-H/2;}
 function resetMatch(){matchActive=false;matchPaused=false;training=false;manual=true;matchKind='idle';sessionStartedAt=0;pausedAt=0;accumulatedPause=0;score=[0,0];clockTicks=0;matchFrame=0;matchDuration=Number($('matchDuration')?.value)||180;matchStats=emptyStats();resetPositions();$('resultPanel').classList.remove('show');$('resultPanel').innerHTML='';updateHUD();toast('새 경기를 준비했어. 경기 시작을 눌러줘.');}
 function prepareSession(kind,duration){if(matchActive||matchPaused){toast('현재 진행 중인 세션을 먼저 종료해 줘.');return false;}applyLineup();training=kind==='training';manual=!training;matchKind=kind;matchDuration=duration;clockTicks=0;matchFrame=0;sessionStartedAt=Date.now();pausedAt=0;accumulatedPause=0;lastSaveAt=Date.now();accumulator=0;lastLoopAt=0;sessionGoalEvents=[];score=[0,0];matchStats=emptyStats();matchPaused=false;selected=blue[5];resetPositions();$('resultPanel').classList.remove('show');$('resultPanel').innerHTML='';$('pauseOverlay').classList.remove('show');matchActive=true;updateHUD();if(kind==='training'){toast(`${Math.round(duration/60)}분 AI 훈련 시작!`);renderAiLab();}else{toast(`${Math.round(duration/60)}분 제한 시간 경기 시작!`);}return true;}
-function startMatch(){
+function startMatch(){playSfx('whistle');
  if(!prepareSession('match',Number($('matchDuration').value)||180))return;
  setView('match');fitGameCanvas();
  const root=document.documentElement;
@@ -1139,8 +1165,10 @@ renderAiLab=function(){ai3RenderTelemetryBase();ai3RefreshLabTelemetry();};
 const AI3_LOOP_PATCH_MARKER='PITCH11_AI3_LOOP_PATCHED';
 
 // Input controls
-window.addEventListener('keydown',e=>{const k=e.key.toLowerCase();if(!document.body.classList.contains('immersive-match'))return;if(['arrowup','arrowdown','arrowleft','arrowright',' '].includes(k))e.preventDefault();keys[k]=true;if(k==='q'&&!e.repeat&&!training&&matchActive)switchPlayer();if(k===' '&&!e.repeat&&!training&&manual&&matchActive)userKick(true);if(k==='e'&&!e.repeat&&!training&&manual&&matchActive)userKick(false);});window.addEventListener('keyup',e=>{keys[e.key.toLowerCase()]=false;});window.addEventListener('blur',()=>{keys={};});document.addEventListener('visibilitychange',()=>{if(document.hidden&&matchActive){matchActive=false;matchPaused=true;pausedAt=Date.now();accumulator=0;keys={};if($('pauseOverlay')&&matchKind==='match')$('pauseOverlay').classList.add('show');updateHUD();renderAiLab();}});
-document.querySelectorAll('[data-move]').forEach(btn=>{const key=btn.dataset.move;const down=e=>{e.preventDefault();keys[key]=true;btn.setPointerCapture?.(e.pointerId);};const up=e=>{e.preventDefault();keys[key]=false;};btn.addEventListener('pointerdown',down);['pointerup','pointercancel','lostpointercapture'].forEach(ev=>btn.addEventListener(ev,up));});document.querySelectorAll('[data-action]').forEach(btn=>btn.addEventListener('pointerdown',e=>{e.preventDefault();if(matchActive&&!training&&manual)userKick(btn.dataset.action==='shoot');}));
+window.addEventListener('keydown',e=>{const k=e.key.toLowerCase();if(!document.body.classList.contains('immersive-match'))return;if(['arrowup','arrowdown','arrowleft','arrowright',' '].includes(k))e.preventDefault();keys[k]=true;if(k==='q'&&!e.repeat&&!training&&matchActive)switchPlayer();if(k===' '&&!e.repeat&&!training&&manual&&matchActive)userKick(true);if(k==='e'&&!e.repeat&&!training&&manual&&matchActive)userKick(false);});window.addEventListener('keyup',e=>{keys[e.key.toLowerCase()]=false;});window.addEventListener('blur',()=>{keys={};joyVec.x=0;joyVec.y=0;if($('touchKnob'))$('touchKnob').style.transform='translate(0px,0px)';});document.addEventListener('visibilitychange',()=>{if(document.hidden&&matchActive){matchActive=false;matchPaused=true;pausedAt=Date.now();accumulator=0;keys={};joyVec.x=0;joyVec.y=0;if($('touchKnob'))$('touchKnob').style.transform='translate(0px,0px)';if($('pauseOverlay')&&matchKind==='match')$('pauseOverlay').classList.add('show');updateHUD();renderAiLab();}});
+(()=>{const stick=$('touchStick'),knob=$('touchKnob');if(!stick||!knob)return;let pid=null;const maxR=34;const updateStick=e=>{const r=stick.getBoundingClientRect(),cx=r.left+r.width/2,cy=r.top+r.height/2;let dx=e.clientX-cx,dy=e.clientY-cy;const d=Math.hypot(dx,dy);if(d>maxR){dx=dx/d*maxR;dy=dy/d*maxR;}joyVec.x=dx/maxR;joyVec.y=dy/maxR;knob.style.transform=`translate(${dx.toFixed(1)}px,${dy.toFixed(1)}px)`;};const resetStick=()=>{pid=null;joyVec.x=0;joyVec.y=0;knob.style.transform='translate(0px,0px)';};stick.addEventListener('pointerdown',e=>{e.preventDefault();pid=e.pointerId;stick.setPointerCapture?.(e.pointerId);updateStick(e);});stick.addEventListener('pointermove',e=>{if(pid===e.pointerId)updateStick(e);});['pointerup','pointercancel','lostpointercapture'].forEach(ev=>stick.addEventListener(ev,e=>{if(pid===e.pointerId)resetStick();}));})();
+document.querySelectorAll('[data-action]').forEach(btn=>btn.addEventListener('pointerdown',e=>{e.preventDefault();const act=btn.dataset.action;if(act==='switch'){if(matchActive&&!training)switchPlayer();return;}if(matchActive&&!training&&manual)userKick(act==='shoot');}));
+if($('soundToggle')){const syncSfxBtn=()=>{const b=$('soundToggle');b.textContent=sfxOn?'🔊':'🔇';b.setAttribute('aria-pressed',String(sfxOn));};syncSfxBtn();$('soundToggle').addEventListener('click',()=>{sfxOn=!sfxOn;localStorage.setItem(SFX_KEY,sfxOn?'on':'off');syncSfxBtn();if(sfxOn)playSfx('whistle');toast(sfxOn?'효과음을 켰어.':'효과음을 껐어.');});}
 document.querySelectorAll('.nav button').forEach(b=>b.addEventListener('click',()=>setView(b.dataset.view)));
 $('homeStartMatch').addEventListener('click',startMatch);
 $('difficulty').value=difficulty;$('difficulty').addEventListener('change',e=>{difficulty=['easy','normal','hard'].includes(e.target.value)?e.target.value:'normal';saveSettings();toast('상대 난이도 설정을 저장했어.');});
